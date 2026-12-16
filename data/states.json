@@ -199,13 +199,13 @@
       "sourceUrl": "https://data.ct.gov/Government/Selected-Online-Sport-Wagering-Data/xf6g-659c",
       "dataPath": "data/ct/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 61,
+      "latestDate": "2026-11-01",
+      "periodCount": 62,
       "latestData": {
-        "handle": 261381366.0,
-        "ggr": 27071738.0,
-        "holdPct": 0.1036,
-        "taxRevenue": 3722363.98
+        "handle": 267645951.0,
+        "ggr": 21172327.0,
+        "holdPct": 0.0791,
+        "taxRevenue": 2911194.96
       },
       "hasAnnotations": false,
       "hasSportsData": false,
@@ -527,5 +527,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-15T08:17:07Z"
+  "lastUpdated": "2026-12-16T04:57:26Z"
 }
