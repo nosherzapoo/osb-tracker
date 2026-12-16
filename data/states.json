@@ -349,13 +349,13 @@
       "sourceUrl": "https://www.michigan.gov/mgcb/detroit-casinos/resources/revenues-and-wagering-tax-information",
       "dataPath": "data/mi/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 70,
+      "latestDate": "2026-11-01",
+      "periodCount": 71,
       "latestData": {
-        "handle": 605365064.72,
-        "ggr": 70668778.89,
-        "holdPct": 0.1167,
-        "taxRevenue": 3176722.83
+        "handle": 651252862.49,
+        "ggr": 38064582.17,
+        "holdPct": 0.0584,
+        "taxRevenue": 1453971.89
       },
       "hasAnnotations": false,
       "hasSportsData": false,
@@ -468,34 +468,6 @@
       "ggrDefinition": "Statistical Win (Handle \u2212 Payouts)"
     },
     {
-      "code": "tn",
-      "name": "Tennessee",
-      "abbreviation": "TN",
-      "taxRate": 0.0185,
-      "taxRateNote": "1.85% on handle since Jul 2023; was 20% on AGI before",
-      "launchDate": "2020-11-01",
-      "frequency": "monthly",
-      "hasOperatorData": false,
-      "operators": [
-        "total"
-      ],
-      "sourceUrl": "https://www.tn.gov/swac/reports.html",
-      "dataPath": "data/tn/",
-      "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 72,
-      "latestData": {
-        "handle": 669278842.0,
-        "ggr": null,
-        "holdPct": null,
-        "taxRevenue": 12381659.0
-      },
-      "hasAnnotations": false,
-      "hasSportsData": false,
-      "sports": [],
-      "ggrDefinition": "Adjusted Gross Income (pre-Jul 2023 only; not reported after)"
-    },
-    {
       "code": "de",
       "name": "Delaware",
       "abbreviation": "DE",
@@ -527,5 +499,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-16T04:57:26Z"
+  "lastUpdated": "2026-12-16T20:10:03Z"
 }
