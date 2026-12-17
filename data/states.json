@@ -50,13 +50,13 @@
       "sourceUrl": "https://gamingcontrolboard.pa.gov/news-and-transparency/revenue",
       "dataPath": "data/pa/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 96,
+      "latestDate": "2026-11-01",
+      "periodCount": 97,
       "latestData": {
-        "handle": 903030415.57,
-        "ggr": 65104420.98,
-        "holdPct": 0.0721,
-        "taxRevenue": 23437591.69
+        "handle": 906015483.12,
+        "ggr": 45670601.57,
+        "holdPct": 0.0504,
+        "taxRevenue": 16441416.52
       },
       "hasAnnotations": false,
       "hasSportsData": false,
@@ -377,13 +377,13 @@
       "sourceUrl": "https://www.msgamingcommission.com/reports/monthly_reports",
       "dataPath": "data/ms/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 95,
+      "latestDate": "2026-11-01",
+      "periodCount": 96,
       "latestData": {
-        "handle": 36191685.65,
-        "ggr": 5251528.78,
-        "holdPct": 0.1451,
-        "taxRevenue": 630183.45
+        "handle": 37610855.39,
+        "ggr": 2388743.25,
+        "holdPct": 0.0635,
+        "taxRevenue": 286649.19
       },
       "hasAnnotations": false,
       "hasSportsData": true,
@@ -468,6 +468,34 @@
       "ggrDefinition": "Statistical Win (Handle \u2212 Payouts)"
     },
     {
+      "code": "tn",
+      "name": "Tennessee",
+      "abbreviation": "TN",
+      "taxRate": 0.0185,
+      "taxRateNote": "1.85% on handle since Jul 2023; was 20% on AGI before",
+      "launchDate": "2020-11-01",
+      "frequency": "monthly",
+      "hasOperatorData": false,
+      "operators": [
+        "total"
+      ],
+      "sourceUrl": "https://www.tn.gov/swac/reports.html",
+      "dataPath": "data/tn/",
+      "dateColumn": "Month",
+      "latestDate": "2026-10-01",
+      "periodCount": 72,
+      "latestData": {
+        "handle": 669278842.0,
+        "ggr": null,
+        "holdPct": null,
+        "taxRevenue": 12381659.0
+      },
+      "hasAnnotations": false,
+      "hasSportsData": false,
+      "sports": [],
+      "ggrDefinition": "Adjusted Gross Income (pre-Jul 2023 only; not reported after)"
+    },
+    {
       "code": "de",
       "name": "Delaware",
       "abbreviation": "DE",
@@ -499,5 +527,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-16T20:10:03Z"
+  "lastUpdated": "2026-12-17T17:04:36Z"
 }
