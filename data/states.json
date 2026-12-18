@@ -270,13 +270,13 @@
       "sourceUrl": "https://lsp.org/about/leadershipsections/bureau-of-investigations/gaming-enforcement-division/gaming-revenue-reports/",
       "dataPath": "data/la/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 61,
+      "latestDate": "2026-11-01",
+      "periodCount": 62,
       "latestData": {
-        "handle": 450250559.86,
-        "ggr": 59357571.95,
-        "holdPct": 0.1318,
-        "taxRevenue": 8903635.79
+        "handle": 461125464.54,
+        "ggr": 44467206.22,
+        "holdPct": 0.0964,
+        "taxRevenue": 6670080.93
       },
       "hasAnnotations": false,
       "hasSportsData": true,
@@ -527,5 +527,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-17T17:04:36Z"
+  "lastUpdated": "2026-12-18T16:38:58Z"
 }
