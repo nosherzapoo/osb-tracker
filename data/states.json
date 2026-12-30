@@ -213,51 +213,6 @@
       "ggrDefinition": "Handle \u2212 Patron Winnings \u2212 Cancelled Wagers"
     },
     {
-      "code": "ia",
-      "name": "Iowa",
-      "abbreviation": "IA",
-      "taxRate": 0.0675,
-      "taxRateNote": "6.75% on net receipts",
-      "launchDate": "2019-08-15",
-      "frequency": "monthly",
-      "hasOperatorData": true,
-      "operators": [
-        "Bally Bet",
-        "Bet365",
-        "BetFred",
-        "BetMGM",
-        "Betway",
-        "BlueBet",
-        "Caesars",
-        "Circa Sports",
-        "DraftKings",
-        "Dubuque Racing",
-        "ESPN Bet",
-        "Elite Hospitality",
-        "FanDuel",
-        "Fanatics",
-        "Retail (All Properties)",
-        "Rush Street Interactive",
-        "SCE Partners",
-        "Sporttrade"
-      ],
-      "sourceUrl": "https://irgc.iowa.gov/publications-reports/sports-wagering-revenue",
-      "dataPath": "data/ia/",
-      "dateColumn": "Month",
-      "latestDate": "2026-11-01",
-      "periodCount": 88,
-      "latestData": {
-        "handle": 332178811.42,
-        "ggr": 15488782.59,
-        "holdPct": 0.0466,
-        "taxRevenue": 1045492.82
-      },
-      "hasAnnotations": false,
-      "hasSportsData": false,
-      "sports": [],
-      "ggrDefinition": "Sports Wagering Net Receipts (Handle \u2212 Payouts)"
-    },
-    {
       "code": "la",
       "name": "Louisiana",
       "abbreviation": "LA",
@@ -527,5 +482,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-29T18:31:23Z"
+  "lastUpdated": "2026-12-30T18:15:30Z"
 }
