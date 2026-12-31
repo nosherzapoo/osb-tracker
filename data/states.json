@@ -117,13 +117,13 @@
       "sourceUrl": "https://casinocontrol.ohio.gov/about/revenue-reports",
       "dataPath": "data/oh/",
       "dateColumn": "Month",
-      "latestDate": "2026-10-01",
-      "periodCount": 46,
+      "latestDate": "2026-11-01",
+      "periodCount": 47,
       "latestData": {
-        "handle": 1073342760.0,
-        "ggr": 98405091.0,
-        "holdPct": 0.0917,
-        "taxRevenue": 19682050.8
+        "handle": 1090696235.0,
+        "ggr": 81818425.0,
+        "holdPct": 0.075,
+        "taxRevenue": 16396053.8
       },
       "hasAnnotations": false,
       "hasSportsData": false,
@@ -482,5 +482,5 @@
       "ggrDefinition": "Net Proceeds (Sports Sales minus Amount Won minus Vendor Fees)"
     }
   ],
-  "lastUpdated": "2026-12-30T18:15:30Z"
+  "lastUpdated": "2026-12-31T18:24:23Z"
 }
